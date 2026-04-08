@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-docker-layer-analyzer"
+version = "0.1.0"
+description = "A CLI tool that analyzes Docker images to identify inefficient layers and suggest optimizations for smaller, faster builds."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "docker-py", "click", "rich", "pyyaml"]
+dependencies = ["docker", "pyyaml", "rich"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-docker-layer-analyzer"
